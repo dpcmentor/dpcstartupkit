@@ -5,7 +5,7 @@
 ---
 
 !!! warning "Caution"
-    Telehealth regulations vary dramatically by state and are actively changing. Most COVID-era flexibilities have expired; the DEA telemedicine prescribing flexibility runs through 2026-12-31. Verify current rules with your state medical board before practicing telehealth across state lines.
+    Telehealth regulations vary dramatically by state and are actively changing. Most COVID-era flexibilities have expired; the DEA telemedicine prescribing flexibility runs through 2027-08-15, after which a DEA special registration (or a pending application for one) is required. Verify current rules with your state medical board before practicing telehealth across state lines.
 
 ---
 
@@ -107,7 +107,7 @@ Not where they live. Not where you are. Where they are *right now*.
 **Most COVID flexibilities have ended; one has not:**
 - HHS OCR's telehealth enforcement discretion, which tolerated FaceTime, Skype and similar consumer apps, expired on 2023-05-11, with a transition period that ended 2023-08-09 (88 FR 22380)
 - Audio-only restrictions returning in some states
-- DEA telemedicine prescribing flexibilities have not tightened; they were extended a fourth time, through 2026-12-31 (see [Controlled Substances](#controlled-substances) below)
+- DEA telemedicine prescribing flexibilities have not tightened yet: a final rule published 2026-12-02 carries them through 2027-08-15, then replaces them with a special registration (see [Controlled Substances](#controlled-substances) below)
 
 **Check current HHS guidance** for any remaining flexibilities.
 
@@ -162,9 +162,19 @@ Not where they live. Not where you are. Where they are *right now*.
 - Contains a "practice of telemedicine" exception; the COVID-era version of that exception has been extended repeatedly rather than allowed to lapse
 
 !!! warning "Subject to change"
-    The DEA and HHS extended the COVID-era telemedicine prescribing flexibilities a fourth time, through 2026-12-31 (21 CFR 1307.41; [90 FR 2025-24123](https://www.federalregister.gov/documents/2025/12/31/2025-24123), effective 2026-01-01). Under the extension, a real-time, two-way audio-video visit satisfies the in-person requirement for Schedule II-V prescriptions; an audio-only visit suffices only for Schedule III-V medications approved for opioid use disorder. In every case the prescription must be for a legitimate medical purpose, you must be DEA-registered, and the state where the patient is located must permit it. A video visit does not "qualify as in-person"; it is a temporary exception to the in-person rule.
+    DEA's final rule on special registrations for telemedicine ([91 FR 77660](https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations), published 2026-12-02, effective 2027-01-01) replaces the COVID-era flexibilities. Those were extended four times and end 2026-12-31 (21 CFR 1307.41; [Federal Register document 2025-24123](https://www.federalregister.gov/documents/2025/12/31/2025-24123)).
 
-    Two permanent rules took effect on 2025-12-31: one for buprenorphine via telemedicine and one for Veterans Affairs practitioners. The DEA's special-registration proposed rule (January 2025) has not been finalized. Check dea.gov before 2027-01-01; the flexibility ends that day unless it is extended or replaced.
+    **2027-01-01 through 2027-08-15** (21 CFR 1307.42): a DEA-registered practitioner may prescribe Schedule II-V controlled substances after a real-time, two-way audio-video visit, with no prior in-person evaluation. The prescription must be for a legitimate medical purpose in the usual course of practice, your registration must cover that class of drug, and every other prescription rule still applies. An audio-only visit does not qualify under this section. A video visit does not "qualify as in-person"; it is a temporary exception to the in-person rule. The law of the state where the patient is located still applies.
+
+    **After 2027-08-15**, prescribing a controlled substance by telemedicine without an in-person evaluation requires one of:
+
+    - a **Telemedicine Prescribing Registration** (Schedule III-V) or an **Advanced Telemedicine Prescribing Registration** (Schedule II-V, for specialists such as psychiatrists and hospice physicians);
+    - an application for either one, filed on or before 2027-08-15 (21 CFR 1307.43). While it is pending you may keep prescribing by audio-video visit, generally only to patients located in the states listed on your application, with patient ID verification, electronic prescribing and PDMP checks;
+    - another route the Ryan Haight Act or DEA's rules allow, such as the buprenorphine and VA rules below.
+
+    DEA expects the online application to open by 2027-06-15. If you prescribe controlled substances by telemedicine to patients you have not seen in person, plan to apply between that date and 2027-08-15.
+
+    Two permanent rules took effect on 2025-12-31: one for buprenorphine via telemedicine and one for Veterans Affairs practitioners. Check dea.gov for the application and for any later changes.
 
 **Also:**
 - State rules vary significantly and may be stricter than the federal rule
@@ -408,7 +418,7 @@ Medicare pays for audio-only telehealth for certain visits through 2027-12-31 ([
 - **IMLC:** [Interstate Medical Licensure Compact](https://imlcc.com/) (imlcc.com; the .org domain no longer belongs to the Compact)
 - **DEA:** Telehealth prescribing guidance at dea.gov
 
-*Sources checked against primary law and agency guidance on 2026-09-22.*
+*Sources checked against primary law and agency guidance on 2026-09-22; the DEA telemedicine section was updated against the final rule (91 FR 77660) on 2026-12-21.*
 
 ---
 
