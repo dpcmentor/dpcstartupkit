@@ -259,7 +259,7 @@ See [Telehealth Platform Requirements](../compliance-legal/telehealth-legal-cons
 
 **Key considerations:**
 - You must be licensed in the state where the patient is physically located at the time of the visit — see [Telehealth Legal Considerations](../compliance-legal/telehealth-legal-considerations.md#the-fundamental-rule) for the rule and the Interstate Medical Licensure Compact
-- DEA telemedicine prescribing flexibilities for controlled substances run through 2026-12-31 — see [Telehealth Legal Considerations](../compliance-legal/telehealth-legal-considerations.md#controlled-substances) and [Controlled Substances Compliance](../compliance-legal/controlled-substances-compliance.md)
+- DEA telemedicine prescribing flexibilities for controlled substances run through 2027-08-15, after which a DEA telemedicine special registration (or an application filed by then) is required — see [Telehealth Legal Considerations](../compliance-legal/telehealth-legal-considerations.md#controlled-substances) and [Controlled Substances Compliance](../compliance-legal/controlled-substances-compliance.md)
 - Some states require specific telehealth consent
 - Interstate telehealth compacts may expand options
 

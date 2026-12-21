@@ -130,7 +130,7 @@ Be honest with yourself about:
 - May frustrate some patients
 
 !!! warning "Subject to change"
-    A telehealth backup service is practising telehealth on your patients, so the same rules apply as for your own video visits. The covering physician must be licensed in the state where the patient is located at the time of the call, and any controlled-substance prescription issued after a video visit with no prior in-person exam relies on the DEA telemedicine flexibility, which currently runs through 2026-12-31 (21 CFR 1307.41; audio-only visits qualify only for Schedule III–V medications for opioid use disorder, and state law may be stricter). See [Telehealth Legal Considerations](../compliance-legal/telehealth-legal-considerations.md) and [Controlled Substances Compliance](../compliance-legal/controlled-substances-compliance.md). Ask any answering, triage or telehealth vendor to sign a business associate agreement before it handles patient information ([BAA Requirements](../compliance-legal/baa-requirements.md)).
+    A telehealth backup service is practising telehealth on your patients, so the same rules apply as for your own video visits. The covering physician must be licensed in the state where the patient is located at the time of the call, and any controlled-substance prescription issued after a video visit with no prior in-person exam relies on the DEA telemedicine flexibility, which runs through 2027-08-15 under DEA's [2026-12-02 final rule](https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations); after that the prescriber needs a DEA telemedicine special registration or an application for one filed by 2027-08-15. Audio-only visits do not qualify except under DEA's separate buprenorphine rule, and state law may be stricter. See [Telehealth Legal Considerations](../compliance-legal/telehealth-legal-considerations.md) and [Controlled Substances Compliance](../compliance-legal/controlled-substances-compliance.md). Ask any answering, triage or telehealth vendor to sign a business associate agreement before it handles patient information ([BAA Requirements](../compliance-legal/baa-requirements.md)).
 
 ---
 
@@ -355,7 +355,7 @@ Clear guidance for when after-hours isn't appropriate:
 
 ### Patients Who Are Out of State
 
-An after-hours call or video visit with a member who is travelling is telehealth delivered where the patient is. Most state boards require you to be licensed in that state, with narrow exceptions for established patients or occasional consultations that vary by state. Controlled-substance prescriptions after a video-only visit rely on the DEA flexibility that runs through 2026-12-31 and on the law of the state where the patient is located. Decide in advance how you will handle these calls and say so in your policy. See [Telehealth Legal Considerations](../compliance-legal/telehealth-legal-considerations.md).
+An after-hours call or video visit with a member who is travelling is telehealth delivered where the patient is. Most state boards require you to be licensed in that state, with narrow exceptions for established patients or occasional consultations that vary by state. Controlled-substance prescriptions after a video-only visit rely on the DEA flexibility that runs through 2027-08-15 (then on a DEA telemedicine special registration) and on the law of the state where the patient is located. Decide in advance how you will handle these calls and say so in your policy. See [Telehealth Legal Considerations](../compliance-legal/telehealth-legal-considerations.md).
 
 ### Coverage Agreements
 
@@ -424,7 +424,7 @@ Consider:
 - [Patient Communication Tools](../technology/patient-communication-tools.md) - Communication systems
 - [Telehealth Platforms](../technology/telehealth-platforms.md) - Video visit tools
 - [Membership Agreement Essentials](../pricing-membership/membership-agreement-essentials.md) - Policy documentation
-- [Telehealth Legal Considerations](../compliance-legal/telehealth-legal-considerations.md) - Licensure where the patient is located; DEA telemedicine flexibility through 2026-12-31
+- [Telehealth Legal Considerations](../compliance-legal/telehealth-legal-considerations.md) - Licensure where the patient is located; DEA telemedicine flexibility through 2027-08-15, then special registration
 - [HIPAA Compliance Basics](../compliance-legal/hipaa-compliance-basics.md) - Whether HIPAA applies to your practice
 - DPC Alliance, DPC Frontier and local DPC groups - Colleague networking and coverage partnerships
 
