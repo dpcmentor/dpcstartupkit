@@ -4,6 +4,36 @@ Meaningful changes to the kit, newest first, in plain language. Typo fixes and
 build housekeeping are left out. Every change, large or small, is visible in the
 [commit history](https://github.com/dpcmentor/dpcstartupkit/commits/main).
 
+## December 2026
+
+- **DEA telemedicine prescribing updated.** DEA published a final rule on
+  2026-12-02 ([91 FR 77660](https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations)).
+  Prescribing controlled substances after a video visit, with no in-person
+  exam, is allowed through 2027-08-15. After that you need a DEA telemedicine
+  special registration or an application filed by that date. The kit had
+  said the flexibility ended 2026-12-31. The telehealth legal page and four
+  related pages are corrected, after a reader reported the change.
+- **EMR vendor directory refreshed.** Prices and terms were rechecked on
+  vendor sites, and several were corrected, including Hint, Atlas.md,
+  SimplePractice and Practice Fusion. Akute and SigmaMD were added, and the
+  comparison table now shows e-prescribing of controlled substances, AI
+  scribe, BAA and free trial. EMR costs on the bootstrap pages now read
+  $90-300/month.
+- **Vendor listing requests.** The contributor guide now says plainly that
+  the kit does not take requests to list a product or company. Vendors are
+  named only when a whole category is reviewed.
+
+## November 2026
+
+- **Corrections across 17 pages.** Among them: Signal and free Google Voice
+  are no longer called HIPAA-appropriate, since neither signs a BAA. The
+  CLIA waiver fee is $248, not $180. Practice Fusion no longer has a free
+  tier. The malpractice "hammer clause" and the IRS deadline for electing
+  S-Corp status are described correctly. The runway example no longer counts
+  the tax reserve as spending money (4.8 months, not 8.7). The Medicare
+  opt-out answer for physicians who never enrolled is firmer, and patient
+  testimonials now note the HIPAA authorization they need.
+
 ## September 2026
 
 - **Templates section restored.** A build-tool default had been silently
