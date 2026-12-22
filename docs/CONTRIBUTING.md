@@ -41,7 +41,8 @@ vendor, consultant or membership organization, and it is not funded by any.
 If you mention a product or company and have a financial relationship with
 it, say so in your pull request so the maintainer can decide how to present
 it. Mentioning several options with plain tradeoffs is fine. Steering readers
-to one is not.
+to one is not. The kit does not accept requests to list a product or
+company; vendors are named only when the maintainers review a category.
 
 **No contract templates.** The kit does not publish membership agreement or policy wording for readers to copy. Refund, termination and disclaimer clauses are dictated by state statute, and wrong wording harms both physician and patient. Describe what an agreement must cover and cite the statute; leave the drafting to the reader's attorney.
 
