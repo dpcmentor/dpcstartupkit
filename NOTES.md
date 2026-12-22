@@ -21,6 +21,68 @@ full explanation of how work is tracked across files and issues.
 
 ---
 
+## Stock replies
+
+Reusable email replies, so every sender gets the same answer. Fill in the
+[bracketed] parts. These are standing reference, not notes to prune.
+
+### Vendor asks to be listed (decline)
+
+Use when a company asks to be added to a page and does not correct or add
+anything in the content itself. Rule: [CONTRIBUTING.md, Disclose
+affiliations](docs/CONTRIBUTING.md#before-you-write). First used 2026-12-22.
+
+> Subject: Re: [their subject]
+>
+> Hi [first name],
+>
+> Thank you for writing, and for being upfront about your interest.
+>
+> The DPC Startup Kit doesn't take listing requests from vendors. We name
+> products only when we review a whole category ourselves, and then we name
+> several with plain tradeoffs, so no company is presented as the
+> recommended choice. Nobody pays for placement or asks for it, and that
+> keeps the kit useful to the physicians who read it.
+>
+> If you ever notice something in the kit that is out of date or wrong,
+> we'd welcome the correction, as we would from anyone.
+>
+> Best wishes,
+>
+> Jack Forbush, DO
+> DPC Startup Kit
+
+### Someone reports an error (thank you)
+
+Use when someone outside the project points out something in the kit that
+is wrong or out of date. Fix it first, citing the primary source, and
+credit them by name in `REVIEW-STATUS.md` (see
+[CONTRIBUTING.md, Credit](docs/CONTRIBUTING.md#credit)). If they asked for
+a link to their own article, the kit links primary sources only. First
+used 2026-12-21 (#92).
+
+> Subject: Re: [their subject]
+>
+> Thank you for writing. You were right: our [page name] page predated
+> [the change], and as written it would have told readers [the wrong
+> thing]. We appreciate you catching it.
+>
+> We've corrected that page [and the related guides] to reflect [the
+> change]. The kit's practice is to cite only primary sources on its pages,
+> so the guides link directly to [the primary source] and not to outside
+> articles. We have, however, credited [name] in the project's review
+> record as the source of the correction. Contributions like this are what
+> keep a free resource accurate, and we're grateful for it.
+>
+> If you notice anything else out of date in the kit, please let us know.
+>
+> With thanks,
+>
+> Jack Forbush, DO
+> DPC Startup Kit
+
+---
+
 ## Active notes
 
 *Drop thoughts, observations, and half-formed ideas here. Date them if
@@ -45,4 +107,4 @@ short tombstone here so you can see what moved out and where it went.*
 
 ---
 
-*Last updated: 2026-04-11*
+*Last updated: 2026-12-22*
