@@ -152,7 +152,7 @@ Large health system EMRs generally not recommended for solo/small DPC.
 | **Lab integration** | Order labs, receive results electronically |
 | **Document management** | Store outside records, consult notes, images |
 | **Mobile access** | Chart on phone/tablet for home visits or after-hours |
-| **Data export** | A complete, usable export you can run yourself. Every vendor says yes, so ask about [format, fee and window](ehr-agreement-checklist.md#3-the-exit-item-11) |
+| **Data export** | A complete, usable export you can run yourself. Do not settle for "yes"; ask about [format, contents, fee and access](ehr-agreement-checklist.md#the-charts) |
 
 ### Important Features
 
@@ -318,10 +318,12 @@ Large health system EMRs generally not recommended for solo/small DPC.
 - What format is data exported in, and what is left out?
 - Is there a fee for data export?
 - How long do I keep access after I leave?
+- If you bill my members, can their saved cards move with me?
 
 **Contract Terms:**
 - What can you change without my signature?
 - What happens if I add a partner or sell?
+- When can you suspend my access?
 
 The [EHR Agreement Checklist](ehr-agreement-checklist.md) covers these and the other clauses to read before you sign.
 

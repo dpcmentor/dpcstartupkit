@@ -332,7 +332,7 @@ These are not built for DPC and have no membership billing, so you would pair th
    - Ongoing help
 
 6. **Can I export my data?**
-   - Every vendor says yes. Ask the format, the fee and how long you keep access after leaving
+   - Do not settle for "yes." Ask the format, the fee and how long you keep access after leaving
    - HIPAA requires patient access
 
 7. **What does the agreement let you do with my data?**
@@ -518,11 +518,12 @@ If your EMR lacks telehealth:
 2. Export all patient data, then open it and check that it is complete
 3. Set up new system completely
 4. Import/migrate data
-5. Run parallel briefly
-6. Train on new system
-7. Notify patients of any portal changes
-8. Give notice, timed so that your access outlasts the migration
-9. Request destruction of the old data only after you have verified your copy
+5. Move membership billing, including saved cards if the old system will release them
+6. Run parallel briefly
+7. Train on new system
+8. Notify patients of any portal or billing changes
+9. Give notice, timed so that your access outlasts the migration
+10. Request destruction of the old data only after you have verified your copy
 
 ### Data Migration
 

@@ -2,9 +2,9 @@
 interactive_checklist: true
 ---
 
-# EHR Agreement Checklist: Who Controls Your Charts?
+# EHR Agreement Checklist: Can You Leave With Your Charts?
 
-> **Quick Summary:** Your EHR agreement decides who can use your patients' records, what the vendor can change without you, and what it costs to leave. Read it the way you would read a non-compete. Check eleven things in the agreement and four things about the company, then take the open questions to your attorney before you sign.
+> **Quick Summary:** Judge an EHR agreement by how it holds up on five bad days: you want to leave, the vendor is sold or shuts down, the system fails, you have a dispute, or you are suddenly not there. Then check what the vendor may do with your data on an ordinary day. Settle the answers in writing before you sign.
 
 !!! warning "Educational Content Only"
     **This is educational content, not legal or financial advice.** Regulations vary by state and change over time. Always consult a healthcare attorney for legal matters and an accountant for tax and financial matters. Verify current requirements with official sources.
@@ -13,199 +13,266 @@ interactive_checklist: true
 
 ## Overview
 
-Most physicians compare EHRs (also called EMRs) on features and price, then click through the agreement. The features are easy to replace. The terms follow you: a data license can outlast your subscription, and a bad exit clause can hold your charts hostage to a fee.
+Physicians compare EHRs (also called EMRs) on features and price. Those matter on a good day. The agreement matters on a bad one, and by then it is too late to change it.
 
-**Read this if** you are about to sign with an EHR vendor, your vendor has sent you new terms, your vendor was just sold, or you are adding a partner or selling your practice.
+**Read this if** you are about to sign, have already signed, were just sent new terms, or plan to add a partner or sell. If you have already signed, start with [Already Signed?](#already-signed)
 
-**Time needed:** about an hour for the company check and an hour or two for the agreement. Do it on a day with no patients.
+The same questions apply to any vendor that holds patient data or bills your members, including AI scribes, messaging tools and membership platforms.
 
-The same questions apply to any vendor that holds patient data, including AI scribes, messaging tools and membership platforms.
+### What to collect first
 
-### Prerequisites
+- The service agreement and every document it refers to, including those at web addresses
+- The Business Associate Agreement (BAA)
+- The price schedule or order form
+- The payment processing agreement, if the system bills your members
 
-- A shortlist of one or two systems (see the [EMR Selection Guide](emr-selection-guide.md))
-- The full agreement, plus every document it refers to: terms of service, privacy policy, acceptable use policy, price schedule and Business Associate Agreement (BAA)
-
-If a vendor will not give you the full agreement before you commit, stop there.
+If a vendor will not show you these before you commit, stop there.
 
 ### Traditional and bootstrap paths
 
 | Path | What to do |
 |------|------------|
-| **Bootstrap** | Read the agreement yourself with this page. Choose month-to-month. Pay an attorney only for the clauses you cannot resolve. |
-| **Traditional** | Have an attorney review the whole agreement and negotiate changes, especially for a multi-year term or several physicians. |
+| **Bootstrap** | Go month-to-month. Read the agreement yourself with this page. Pay an attorney only for what you cannot resolve. |
+| **Traditional** | Have an attorney review and negotiate the whole agreement, especially for a multi-year term or several physicians. |
 
-Starting on paper or simple documents? You can skip this page until you sign with a vendor. Paper has no data license.
+Still on paper or simple documents? Come back when you are ready to sign with a vendor.
 
----
+### If you only have 20 minutes
 
-## Before the Agreement: Check the Company
+Get written answers to these four:
 
-A clause is a permission. Whether it gets used depends on who runs the company and who they answer to. The same clause can sit unused for years, then be used the month after a sale. Most of this is public.
-
-| Check | Where to look | Ask |
-|-------|---------------|-----|
-| **Who owns it** | Funding announcements, press releases, the "About" page | Who funds this company, what return do they need, and by when? |
-| **Who advises it** | Board and advisory lists | Has anyone here run a practice like mine? Are they still involved? |
-| **What the founders did before** | Past companies, professional profiles | How did those companies end, and what happened to their customers? |
-| **How it has behaved** | News, breach reports, court records, physician forums | How did it handle price increases, outages, breaches and departing customers? |
-
-Outside investment is not a red flag by itself. It tells you that a price increase, a new use of data or a sale is more likely, so the clauses covering those matter more.
-
-!!! tip "Call two practices that left"
-    Vendors give you references who stayed. Ask physician groups for two practices that left in the past year. Ask how long the export took, what it cost, what was missing, and whether anyone answered the phone.
+1. Can I run a complete export myself, today, at no charge?
+2. If you also bill my members, can their saved cards and bank accounts move with me?
+3. Can you suspend my access, and for what?
+4. What may you do with my data besides run the service?
 
 ---
 
-## Eleven Things to Find in the Agreement
+## Bad Day 1: You Want to Leave
 
-| # | Clause | What to look for | Ask |
-|---|--------|------------------|-----|
-| 1 | **Acceptance** | Continued use counts as agreeing to new terms, sometimes through a screen that blocks the chart until you click | How will I be told about new terms, how long do I have, and what happens if I decline? |
-| 2 | **Changes** | The vendor can change terms, policies or prices alone. Documents that live at a web address can change without notice | Which documents can change without my signature, and when do changes take effect? |
-| 3 | **Data license** | A license to use what you enter, beyond running the service for you | What can my data be used for besides operating the software? Does that end when I leave? |
-| 4 | **Promises about patients** | You warrant that you have every patient permission the data license needs | What am I promising, and what would I have to tell patients to make it true? |
-| 5 | **Derived data** | The vendor owns de-identified, pooled and usage data, and any suggestions you send | Who owns data derived from my practice, and what survives termination? |
-| 6 | **Outside rules** | Duties passed through from prescribing, lab and payment networks, such as background checks you pay for and certify | Which outside parties impose duties on me, what do they cost, and what am I certifying? |
-| 7 | **Audits** | The vendor can audit your use, and may bill you if it finds a problem | What can be audited, how often, on what notice, and who pays? |
-| 8 | **Indemnity** | Vendor liability is capped, but your duty to defend the vendor is not | Is my indemnity capped? Does it reach claims caused by what the vendor did with my data? |
-| 9 | **Change of control** | The vendor can assign the contract freely, but you need consent to add an owner, restructure or sell | What happens to this contract if I add a partner or sell? |
-| 10 | **Public comment** | Limits on publishing reviews or comparing the product with others | Am I restricted from describing my experience? |
-| 11 | **Exit** | Export format, export fee, access window after termination, and a notice period you keep paying for | What is the format, the fee and the window, and what do I pay during notice? |
+### The charts
 
-**Also check:** updates you cannot decline, usage limits that trigger extra charges, who absorbs a billing error and by what deadline, and how the agreement defines "support."
-
----
-
-## The Three That Matter Most
-
-If you only have time for three, read these.
-
-### 1. The data license (items 3, 4 and 5)
-
-"You own your data" does not settle this. You can own the data and still grant the vendor a broad, permanent license to use it. Read the license, not the ownership sentence.
-
-The BAA matters here too. If you are a HIPAA covered entity:
-
-- The vendor may use protected health information (PHI) only as the BAA permits or the law requires ([45 CFR 164.504(e)](https://www.ecfr.gov/current/title-45/section-164.504)).
-- De-identifying PHI is itself a use of PHI, so the vendor needs permission in the BAA to do it ([HHS FAQ 544](https://www.hhs.gov/hipaa/for-professionals/faq/544/may-a-health-information-organization-de-identify-information/index.html)). Look for the word "de-identify."
-- Once data is properly de-identified, HIPAA no longer limits what the vendor does with it. **The time to say no is before you sign.**
-
-Read the service agreement and the BAA side by side. Ask which one controls if they conflict. Many DPC practices that bill no insurance electronically are not covered entities (see [HIPAA Compliance Basics](../compliance-legal/hipaa-compliance-basics.md)). If that is you, the contract may be your main protection, which makes these clauses more important, not less.
-
-### 2. Change of control (item 9)
-
-Find this paragraph before you add a partner, convert your entity or list the practice for sale. If the vendor's consent is required, get it in writing early. See [Partnership Structures](../business-formation/partnership-structures.md) and [Exit Planning](../business-formation/exit-planning.md).
-
-### 3. The exit (item 11)
-
-"Can I export my data?" is the wrong question, because every vendor says yes. Ask these instead:
+Do not settle for "yes, you can export." Ask for the details:
 
 | Question | A workable answer | A warning sign |
 |----------|-------------------|----------------|
 | What format? | Structured data another system can import, plus readable PDFs | PDFs only, or "it depends" |
 | What is included? | Notes, labs, images, scanned documents, messages, medication history and the audit log | Demographics and a summary only |
-| Who runs it? | You can run a full export yourself, any time | Only by support ticket after you give notice |
-| What does it cost? | No fee, or a fixed fee written in the agreement | "Quoted at termination" |
-| How long do I have? | Read-only access for a stated period after termination | Access ends on the last paid day |
-| What do I pay during notice? | A short notice period on a monthly plan | Payment through the end of a multi-year term |
+| Who runs it? | You, at any time | Only by support ticket after you give notice |
+| What does it cost? | Nothing, or a fixed fee in the agreement | "Quoted at termination" |
+| How long do I keep access? | Read-only access for a stated period | Ends on the last paid day |
+
+### The membership billing
+
+This is the exit problem most specific to DPC. If your EHR or membership platform also charges your members, leaving can mean asking every member to enter a card again. Some will not get around to it, and you lose the revenue.
+
+Saved cards often can be moved. Stripe, for example, will transfer them to another processor that meets the top card-security standard ([Stripe: data export](https://docs.stripe.com/get-started/data-migrations/pan-export)). Whether *you* can request that depends on whose processing account it is. Ask:
+
+- Is the processing account in my practice's name, or yours?
+- Will you release saved cards and bank accounts to my next processor? In writing, at what cost, and how long does it take?
+- Can I use my own processor instead?
+- What happens to payouts and refunds in progress when I leave?
+
+Plan for several weeks. See [Payment Processing Options](../pricing-membership/payment-processing-options.md).
+
+### The bill
+
+- **Auto-renewal.** Find the renewal date and the cancellation window. Put both on your calendar the day you sign.
+- **Price increases.** Look for a cap, advance notice, and a right to leave without penalty if you reject the new price.
+- **Early termination.** Know whether you owe the rest of the term.
+
+---
+
+## Bad Day 2: The Vendor Changes Hands or Shuts Down
+
+Small DPC vendors get bought, merge and close. A new owner inherits every right you granted the old one.
+
+| Event | What to look for |
+|-------|------------------|
+| **Sale** | Can they transfer your contract without asking? Do you get a right to leave if they do? |
+| **New terms** | Can terms or prices change without your signature? Does clicking through, or just logging in, count as agreeing? |
+| **Shutdown or retired product** | How much notice, and is a full export guaranteed? |
+| **Insolvency** | A contract promise may be worth little once the company cannot pay staff to keep it. Your own recent export is the real protection. |
+
+**Your changes count too.** Some agreements require the vendor's consent before you add an owner, restructure or sell. Find that clause before you talk to a partner or buyer. See [Partnership Structures](../business-formation/partnership-structures.md) and [Exit Planning](../business-formation/exit-planning.md).
+
+**Look into the company.** Search for its investors, recent ownership changes, past outages and breaches. Then find a practice that recently left and ask how it went. Outside investment is not a red flag, but it makes a sale or price increase more likely.
+
+---
+
+## Bad Day 3: The System Fails
+
+### Outages
+
+- Is there an uptime commitment, and what do you get if they miss it?
+- Can you see schedules, medication lists and allergies while it is down?
+- How do you reach a person after hours? Check how the agreement defines "support."
+
+If you are a HIPAA covered entity, you need your own plan for this whatever the vendor promises. The Security Rule requires a data backup plan, a disaster recovery plan and an emergency mode operation plan ([45 CFR 164.308(a)(7)](https://www.ecfr.gov/current/title-45/section-164.308)).
+
+### Breaches
+
+- Does the liability cap apply to a breach the vendor caused? A cap of a few months' fees will not cover patient notices, credit monitoring and legal help.
+- Who pays for notification, and how soon must they tell you?
+- Do they carry cyber insurance, and at what limit?
+
+Your own cyber policy may need to fill the gap. See the [Business Insurance Guide](../business-formation/business-insurance-guide.md) and the [Incident Response Plan](../compliance-legal/incident-response-plan.md).
+
+---
+
+## Bad Day 4: You Have a Dispute
+
+- **Suspension.** Can they cut off access for a late or disputed payment? Look for written notice, time to fix the problem, and read-only access in the meantime.
+- **Indemnity.** Check whether your duty to cover the vendor's legal costs has a limit, and whether it includes problems the vendor caused.
+- **Where and how.** Look for required arbitration, a distant court, or a duty to pay their legal fees if you lose.
+- **Audits and certifications.** Can they inspect your use and bill you for it? Prescribing, lab and payment networks may add duties you have to certify.
+- **Speaking up.** Look for limits on reviewing the product or comparing it with others.
+- **Who signed.** Sign as your practice entity, not personally, and watch for a personal guarantee.
+
+---
+
+## Bad Day 5: You Are Not There
+
+If a solo physician dies or is disabled, someone still has to reach the charts, warn patients and stop the billing. Few people check whether the vendor will let them.
+
+- Can you name a second administrator now, at no extra charge?
+- What will the vendor require from your spouse, executor or covering physician before granting access?
+- How long will the account stay open if payments stop?
+
+Write the answers into your [emergency plan](../business-formation/exit-planning.md#emergency-exit-planning), and name a records custodian if your state requires one.
+
+---
+
+## An Ordinary Day: What They Do With Your Data
+
+An agreement can say that you own your data and still let the vendor use it broadly. Read what they are *licensed* to do.
+
+| Ask about | What to pin down |
+|-----------|------------------|
+| **Purpose** | Is use limited to running the service for you? |
+| **AI training** | Can notes, messages or visit recordings train models, theirs or another company's? Can you opt out? |
+| **De-identified data** | Can they create it, sell it and keep it after you leave? |
+| **Subcontractors** | Who else receives the data, and is any of it stored or viewed outside the U.S.? |
+| **Your promises** | Do you guarantee that patients agreed to all this? If so, did they? |
+| **Duration** | Which of these rights end when the contract does? |
+
+If you are a HIPAA covered entity, the BAA sets limits here:
+
+- The vendor may use protected health information (PHI) only as the BAA permits or the law requires ([45 CFR 164.504(e)](https://www.ecfr.gov/current/title-45/section-164.504)).
+- De-identifying PHI is itself a use of PHI, so the BAA has to allow it ([HHS FAQ 544](https://www.hhs.gov/hipaa/for-professionals/faq/544/may-a-health-information-organization-de-identify-information/index.html)). Search the BAA for "de-identify."
+- Once data is properly de-identified, HIPAA no longer limits its use. **The time to say no is before you sign.**
+
+Ask which document controls if the BAA and the service agreement conflict. Many DPC practices that bill no insurance electronically are not covered entities (see [HIPAA Compliance Basics](../compliance-legal/hipaa-compliance-basics.md)). If that is you, the contract may be your main protection.
 
 ---
 
 ## Federal Rules That May Help
 
-These rules help with some of the items above. They do not replace reading the agreement.
-
 | Rule | What it does | Limits |
 |------|--------------|--------|
-| **No "kill switch"** | HHS says a business associate may not block or terminate a covered entity's access to its own PHI, for example in a payment dispute ([HHS FAQ 2074](https://www.hhs.gov/hipaa/for-professionals/faq/2074/may-a-business-associate-of-a-hipaa-covered-entity-block-or-terminate-access/index.html)) | Applies when you are a covered entity. HHS also expects you not to sign terms that keep you from your own records |
+| **No "kill switch"** | HHS says a business associate may not block or terminate a covered entity's access to its own PHI ([HHS FAQ 2074](https://www.hhs.gov/hipaa/for-professionals/faq/2074/may-a-business-associate-of-a-hipaa-covered-entity-block-or-terminate-access/index.html)) | Applies when you are a covered entity. HHS also expects you not to sign terms that keep you from your own records |
 | **Export fees** | The information-blocking rules do not protect a fee for exporting electronic health information through the certified export function when you are switching systems ([45 CFR 171.302](https://www.ecfr.gov/current/title-45/section-171.302)) | Applies to certified health IT |
 | **Right to talk about the product** | Developers of certified health IT are limited in restricting what users say about usability, security, user experience and related topics ([45 CFR 170.403](https://www.ecfr.gov/current/title-45/section-170.403)) | Applies to developers of certified health IT, with exceptions. The certification rules were revised effective 2026-12-28, so read the current text |
 
-**Ask every vendor: "Is your product ONC-certified, and to which criteria?"** Certification is voluntary, and a DPC-focused EHR may not have it. Look the product up in the federal [Certified Health IT Product List](https://chpl.healthit.gov/). If it is not listed, do not count on the last two rules. Get the export terms and your right to comment written into the agreement.
+**Ask every vendor: "Is your product ONC-certified, and to which criteria?"** Certification is voluntary, and a DPC-focused EHR may not have it. Look the product up in the federal [Certified Health IT Product List](https://chpl.healthit.gov/). If it is not listed, do not count on the last two rules. Get those protections written into the agreement.
 
 ---
 
 ## If the Vendor Will Not Negotiate
 
-Many vendors offer a small practice standard terms only. You still have options:
+Many offer a small practice standard terms only. You can still:
 
-1. **Ask anyway.** Fee, notice period, export format and access window are the easiest to move. Get the answer in an order form or signed amendment. A sales email may not count.
-2. **Go month-to-month.** A short term is the cheapest protection against terms you cannot change.
-3. **Run your own export on a schedule.** Do one in the first month, open it, and confirm that it is complete. Repeat at least quarterly and store it with the same safeguards as the live chart.
-4. **Save the terms.** Keep a dated PDF of every document you accepted, including the ones at web addresses. Save each new version.
-5. **Walk away** if the data license, indemnity or exit terms are ones you could not live with after the company is sold.
-
----
-
-## Common Mistakes
-
-- **Asking who owns the data and stopping there.** Ask what the vendor is licensed to do with it.
-- **Signing on a clinic day.** If a new-terms screen blocks the chart, save a copy of the terms, then read them that evening.
-- **Testing the export for the first time when you leave.** Test it while you are a customer in good standing.
-- **Giving notice before exporting.** Export, check the file, then give notice.
-- **Telling the vendor to destroy your data too soon.** Confirm that your copy is complete first. Your state's record-retention duty stays with you. See [Required Documentation](../compliance-legal/required-documentation.md).
-- **Forgetting the smaller tools.** An AI scribe or messaging app may take a broader license than your EHR does.
+1. **Ask for the small things.** Export format, fee, access window and notice period are reasonable requests. Get them in a signed order form or amendment. A sales email may not count.
+2. **Stay month-to-month.** It is the cheapest protection against terms you cannot change.
+3. **Keep your own processor** for membership billing if the system allows it.
+4. **Export on a schedule.** Do the first one in month one, open it and check it. Repeat at least quarterly, and store it as securely as the live chart.
+5. **Walk away** if you could not live with the terms under a new owner.
 
 ---
 
-## Questions for Your Attorney
+## Already Signed?
 
-A focused review of a few clauses costs less than an open-ended one. Bring the agreement, the BAA and these questions:
+Most readers have. You still have leverage, mostly at renewal.
 
-1. Which terms can change without my signature?
-2. What does the data license allow beyond running the software for my practice, and what survives after I leave?
-3. What am I promising about my patients? Does my membership agreement or privacy notice need to say anything about it?
-4. Is my indemnity capped, and does it reach what the vendor does with my data?
-5. What happens if I add a partner, change my entity or sell?
-6. If the service agreement and the BAA conflict, which one controls?
+| When | Do this |
+|------|---------|
+| **This week** | Run a full export and open it. Save dated copies of the agreement, the BAA and every linked document. |
+| **This month** | Find the renewal date and notice deadline. Add a second administrator. Ask who holds the processing account. |
+| **90 days before the notice deadline** | Ask for the changes you want, starting with export, suspension and data use. Price an alternative so you can mean it. |
+| **When new terms arrive** | Save a copy before you click. Compare it with the old version. Object in writing if you disagree, and ask what happens if you decline. |
+| **If you leave** | Export and verify first, move billing second, give notice third. Ask for destruction of the old data only after your copy is confirmed. |
 
-See [Working with Attorneys](../business-formation/working-with-attorneys.md) for limited-scope review.
+Your state's record-retention duty stays with you after you switch. See [Required Documentation](../compliance-legal/required-documentation.md).
 
 ---
 
-## Checklist: Before You Sign
+## Taking It to an Attorney
 
-### The company
-- [ ] Looked up owners and investors
-- [ ] Checked the board and advisors for practicing physicians
-- [ ] Looked up the founders' earlier companies
-- [ ] Searched for breaches, outages, lawsuits and price increases
-- [ ] Talked to two practices that left
+A review limited to a few clauses costs less than an open-ended one. Mark the clauses that worry you, and ask:
 
-### The agreement
-- [ ] Collected every document the agreement refers to
-- [ ] Found how new terms are accepted
-- [ ] Found what can change without my signature
-- [ ] Read the data license and what survives termination
-- [ ] Read what I promise about patient permissions
-- [ ] Checked who owns de-identified data
-- [ ] Listed duties passed through from outside networks
-- [ ] Read the audit clause and who pays
-- [ ] Checked whether my indemnity is capped
-- [ ] Read the change-of-control clause
-- [ ] Checked for limits on public comment
-- [ ] Got export format, fee and access window in writing
+1. Which of these are unusual, and which are standard?
+2. What is my worst realistic cost under the indemnity and liability terms?
+3. Do my membership agreement and privacy notice match what I am promising about patient data?
+4. If the vendor will change only two things, which two should I ask for?
 
-### The BAA
-- [ ] Signed before any patient data goes in
-- [ ] Checked for permission to de-identify data
-- [ ] Confirmed which document controls in a conflict
+See [Working with Attorneys](../business-formation/working-with-attorneys.md).
+
+---
+
+## Checklist: EHR Agreement
+
+### Leaving
+- [ ] Export format, contents and fee in writing
+- [ ] Access period after termination in writing
+- [ ] Processing account owner confirmed
+- [ ] Saved cards and bank accounts can move
+- [ ] Renewal date and notice deadline on calendar
+- [ ] Price increase terms found
+
+### Sale or shutdown
+- [ ] Vendor's right to transfer the contract read
+- [ ] How terms can change is understood
+- [ ] Shutdown notice and export terms found
+- [ ] Consent rules for adding an owner or selling read
+- [ ] Company history and ownership searched
+- [ ] Talked to a practice that left
+
+### Failure
+- [ ] Uptime and support terms read
+- [ ] Downtime access tested or planned
+- [ ] Breach costs and liability cap compared
+- [ ] Own cyber coverage checked
+
+### Dispute
+- [ ] Suspension terms read
+- [ ] Indemnity limits read
+- [ ] Arbitration, venue and legal fee terms read
+- [ ] Signed as the practice entity
+
+### Absence
+- [ ] Second administrator added
+- [ ] Vendor's access rules for a successor known
+
+### Data use
+- [ ] License limited to running the service, or accepted knowingly
+- [ ] AI training terms read
+- [ ] De-identification terms read in the BAA
+- [ ] BAA signed before patient data goes in
 
 ### After signing
-- [ ] Saved dated copies of all terms
-- [ ] Ran and opened a test export in the first month
-- [ ] Set a quarterly export reminder
+- [ ] Dated copies of all terms saved
+- [ ] First export run and opened
+- [ ] Quarterly export reminder set
 
 ---
 
 ## Key Takeaways
 
-- The agreement matters as much as the features, and it lasts longer.
-- Ownership is not the question. The license is.
-- Every vendor lets you export. Format, fee and window decide whether you can leave.
-- Research the company first. A clause is only as safe as whoever owns the vendor next year.
-- Test your export before you need it.
+- Read the agreement for the bad days. The demo covers the good ones.
+- A recent export you have opened yourself protects you better than any clause.
+- In DPC, moving the billing can be harder than moving the charts.
+- What the vendor may do with your data matters more than who "owns" it.
+- Already signed? Export this week, then negotiate at renewal.
 
 ---
 
@@ -216,6 +283,6 @@ See [Working with Attorneys](../business-formation/working-with-attorneys.md) fo
 - [BAA Requirements](../compliance-legal/baa-requirements.md) - What the BAA must contain
 - [AI Clinical Tools](ai-clinical-tools.md) - Scribes and where their data goes
 
-## Sources
+## Further Reading
 
-The eleven agreement items and four company checks are adapted from Maryal Concepcion, MD, FAAFP, ["Who Owns Your Charts? Reading a Direct Primary Care EHR Agreement Like a Non-Compete"](https://www.mydpcstory.com/post/direct-primary-care-ehr-agreement-who-owns-your-charts) (My DPC Story, December 2026). Federal rules are linked where they are cited.
+This page was prompted by Maryal Concepcion, MD, FAAFP, ["Who Owns Your Charts? Reading a Direct Primary Care EHR Agreement Like a Non-Compete"](https://www.mydpcstory.com/post/direct-primary-care-ehr-agreement-who-owns-your-charts) (My DPC Story, December 2026). Several of the clauses above, including data licenses, change of control and limits on public comment, are ones that article brought to our attention. It is worth reading in full for a physician's first-hand view.

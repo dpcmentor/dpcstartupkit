@@ -7,7 +7,7 @@ This section covers technology selection and implementation for Direct Primary C
 | Guide | Description |
 |-------|-------------|
 | [EMR Selection Guide](emr-selection-guide.md) | Evaluation framework for DPC-appropriate EMRs |
-| [EHR Agreement Checklist](ehr-agreement-checklist.md) | Data license, exit terms and other clauses to read before you sign |
+| [EHR Agreement Checklist](ehr-agreement-checklist.md) | Exit, billing, outage, dispute and data-use terms to settle before you sign |
 | [Telehealth Platforms](telehealth-platforms.md) | HIPAA-compliant video visit options |
 | [Patient Communication Tools](patient-communication-tools.md) | Secure messaging, VoIP, professional email |
 | [Practice Website Essentials](practice-website-essentials.md) | Building your online presence |
