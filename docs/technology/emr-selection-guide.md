@@ -417,7 +417,7 @@ The [EHR Agreement Checklist](ehr-agreement-checklist.md) covers these and the o
 
 ### Mistake 5: Skipping References
 **Problem:** Relying on demos and marketing; surprised by real-world issues.
-**Solution:** Always talk to current users, especially DPC practices. Talk to two practices that left, too.
+**Solution:** Always talk to current users, especially DPC practices. Ask to hear from a former customer, too.
 
 ### Mistake 6: Signing Without Reading the Agreement
 **Problem:** Comparing features for weeks, then clicking through the terms that control your charts.
