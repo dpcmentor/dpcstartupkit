@@ -115,6 +115,7 @@ HIPAA requires specific provisions ([45 CFR 164.504(e)(2)](https://www.ecfr.gov/
 **2. Prohibited Uses**
 - BA cannot use PHI except as permitted
 - Cannot disclose except as permitted
+- De-identifying PHI counts as a use, so the BA needs permission in the BAA to do it ([HHS FAQ 544](https://www.hhs.gov/hipaa/for-professionals/faq/544/may-a-health-information-organization-de-identify-information/index.html)). Decide whether you want to grant it
 
 **3. Safeguards, Including the Security Rule**
 - BA must implement appropriate safeguards
@@ -266,11 +267,12 @@ HIPAA requires specific provisions ([45 CFR 164.504(e)(2)](https://www.ecfr.gov/
 
 ### Vendor Termination
 
-1. Notify vendor of termination
-2. Request return or destruction of PHI
-3. Get confirmation
-4. Update tracking system
-5. Keep BAA on file for 6 years from the later of its creation or the date it was last in effect ([45 CFR 164.530(j)](https://www.ecfr.gov/current/title-45/section-164.530))
+1. Export your data and confirm that the copy is complete
+2. Notify vendor of termination
+3. Request return or destruction of PHI
+4. Get confirmation
+5. Update tracking system
+6. Keep BAA on file for 6 years from the later of its creation or the date it was last in effect ([45 CFR 164.530(j)](https://www.ecfr.gov/current/title-45/section-164.530))
 
 ---
 
@@ -289,7 +291,7 @@ HIPAA requires specific provisions ([45 CFR 164.504(e)(2)](https://www.ecfr.gov/
 ### Mistake 3: Not Reading the BAA
 
 **Problem:** Signing without understanding terms.
-**Solution:** Review key provisions, especially breach notification timelines.
+**Solution:** Review key provisions, especially breach notification timelines, de-identification rights and what happens to PHI at termination. Read it next to the service agreement, which may grant a broader data license. See the [EHR Agreement Checklist](../technology/ehr-agreement-checklist.md).
 
 ### Mistake 4: Forgetting Subcontractors
 
@@ -352,6 +354,7 @@ HIPAA requires specific provisions ([45 CFR 164.504(e)(2)](https://www.ecfr.gov/
 - [ ] Update tracking as needed
 
 ### Vendor Termination
+- [ ] Export data and verify the copy
 - [ ] Request PHI return/destruction
 - [ ] Get confirmation
 - [ ] Update tracking

@@ -257,7 +257,8 @@ If you are converting rather than closing, the records of patients who do not jo
 ### Electronic Records
 
 - Ensure you have continued access to your EHR data
-- Export/archive patient records
+- Export/archive patient records, and open the export to confirm that it is complete before access ends
+- Check the export fee, format and access window in the current agreement, and the same terms in the new one ([EHR Agreement Checklist](../technology/ehr-agreement-checklist.md))
 - If changing EMR systems, plan data migration
 
 ---

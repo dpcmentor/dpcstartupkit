@@ -6,6 +6,12 @@ build housekeeping are left out. Every change, large or small, is visible in the
 
 ## December 2026
 
+- **EHR Agreement Checklist added.** A new page covers
+  [what to read before you sign with an EHR vendor](technology/ehr-agreement-checklist.md):
+  eleven clauses, four checks on the company, and the federal rules that may
+  help. It is adapted from an article by Maryal Concepcion, MD, of My DPC
+  Story. The EMR, BAA, attorney, partnership and exit pages now point to it,
+  and the switching steps say to verify your export before you give notice.
 - **DEA telemedicine prescribing updated.** DEA published a final rule on
   2026-12-02 ([91 FR 77660](https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations)).
   Prescribing controlled substances after a video visit, with no in-person

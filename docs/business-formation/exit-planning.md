@@ -39,6 +39,7 @@ Even if retirement is decades away:
 - Good reputation/brand
 - Growth potential
 - Favorable lease/location
+- Vendor contracts that transfer to a buyer, starting with your [EHR agreement](../technology/ehr-agreement-checklist.md)
 
 **Low value factors:**
 - Physician-dependent relationships
@@ -315,7 +316,7 @@ Even if retirement is decades away:
 - Who contacts patients
 - Who handles medical records
 - How refunds are processed
-- Who has access to systems
+- Who has access to systems, including how to export the charts from your EHR
 - Legal/financial contacts
 - Successor or coverage options
 

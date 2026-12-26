@@ -285,6 +285,7 @@ Watch for these warning signs:
 - Agree on practice philosophy
 - Get to know their family/life situation
 - Talk about exit scenarios upfront
+- Check whether your [EHR agreement](../technology/ehr-agreement-checklist.md) needs the vendor's consent to add an owner
 
 ### During the Partnership
 

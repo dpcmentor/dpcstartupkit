@@ -39,6 +39,8 @@ When you need an EMR:
 
 Until then: Paper or simple digital docs are fine.
 
+When you do sign up, go month-to-month and read the [EHR Agreement Checklist](../technology/ehr-agreement-checklist.md) first.
+
 ---
 
 ### A Website?

@@ -33,6 +33,7 @@ Having the right legal support protects your DPC practice and helps you navigate
 |------|--------------------------|
 | LLC formation (simple) | May be able to DIY in some states |
 | Basic contracts | Templates may suffice with attorney review |
+| EHR agreement | When the data license, indemnity or exit terms are unclear, or the term is longer than a year. Bring the [EHR Agreement Checklist](../technology/ehr-agreement-checklist.md) questions |
 | Business registration | Usually straightforward |
 
 ### Ongoing Operations
@@ -280,6 +281,7 @@ The rows above are itemized. [Choosing a Legal Entity](choosing-legal-entity.md#
 | Solo operating agreement | May use template with review |
 | Short-term lease | Lower risk; maybe review only |
 | Basic vendor contracts | Templates may suffice |
+| EHR and other vendors holding patient data | You sign their terms, not a template; [read them closely](../technology/ehr-agreement-checklist.md) and get limited review of what you cannot resolve |
 
 ---
 

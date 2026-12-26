@@ -332,15 +332,21 @@ These are not built for DPC and have no membership billing, so you would pair th
    - Ongoing help
 
 6. **Can I export my data?**
-   - Critical for switching
+   - Every vendor says yes. Ask the format, the fee and how long you keep access after leaving
    - HIPAA requires patient access
+
+7. **What does the agreement let you do with my data?**
+   - Read the data license, not just the "you own your data" line
+   - See the [EHR Agreement Checklist](ehr-agreement-checklist.md)
 
 ### Red Flags
 
 - Long-term contracts required
 - Hidden fees (setup, eFax, EPCS, portal, telehealth)
 - No BAA, or a BAA only on a higher tier
-- No data export
+- No data export, or an export fee "quoted at termination"
+- A data license that goes beyond running the service or survives termination
+- Terms or prices that can change without notice
 - Poor reviews on support
 - Company instability
 
@@ -508,12 +514,15 @@ If your EMR lacks telehealth:
 
 ### How to Switch
 
-1. Export all patient data
-2. Set up new system completely
-3. Import/migrate data
-4. Run parallel briefly
-5. Train on new system
-6. Notify patients of any portal changes
+1. Reread your current agreement: notice period, export fee and access window
+2. Export all patient data, then open it and check that it is complete
+3. Set up new system completely
+4. Import/migrate data
+5. Run parallel briefly
+6. Train on new system
+7. Notify patients of any portal changes
+8. Give notice, timed so that your access outlasts the migration
+9. Request destruction of the old data only after you have verified your copy
 
 ### Data Migration
 
@@ -547,6 +556,7 @@ Most EMRs offer migration support (sometimes for a fee). Get data in:
 
 ## Related Guides
 
+- [EHR Agreement Checklist](ehr-agreement-checklist.md)
 - [Technology for DPC](../technology/)
 - [Telehealth Legal Considerations](../compliance-legal/telehealth-legal-considerations.md)
 - [Lab Partners](../resources/lab-partners.md)
@@ -555,7 +565,7 @@ Most EMRs offer migration support (sometimes for a fee). Get data in:
 ---
 
 !!! tip
-    Most EMR decisions can be changed later. Don't let analysis paralysis delay your launch. Pick something reasonable, learn it well, and know you can switch if needed.
+    Most EMR decisions can be changed later. Don't let analysis paralysis delay your launch. Pick something reasonable and learn it well. What makes switching possible is the agreement, so [check the exit terms](ehr-agreement-checklist.md) before you sign.
 
 !!! note
     **Disclaimer:** EMR vendors update pricing, features, and terms regularly. We make no guarantees about the accuracy or completeness of this information. Verify all details directly with vendors before purchasing. Have a correction or addition? [Submit an issue](https://github.com/dpcmentor/dpcstartupkit/issues).
