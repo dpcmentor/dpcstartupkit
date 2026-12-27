@@ -92,7 +92,7 @@ Prices and features below were checked on each vendor's own site on 2026-11-02 u
 | Integrations | Partners with other EMRs (Akute, Cerbo, Elation, athenahealth and others) if you'd rather chart elsewhere |
 
 **Pros:**
-- Long-standing leader in DPC membership billing
+- Long established in DPC membership billing
 - Employer contract and payment automation
 - Use it as your EMR or alongside another one
 
@@ -100,7 +100,7 @@ Prices and features below were checked on each vendor's own site on 2026-11-02 u
 - Tiers step up with member count
 - No free trial
 
-**Best for:** Practices that want best-in-class membership billing, with or without its EMR
+**Best for:** Practices that want dedicated membership billing, with or without its EMR
 
 **Website:** [hint.com](https://www.hint.com/)
 
