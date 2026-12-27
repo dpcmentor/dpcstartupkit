@@ -57,6 +57,7 @@ When considering a commercial solution, assess:
 - [ ] **Cost** — What's the monthly/annual subscription?
 - [ ] **BAA Availability** — Will they sign a Business Associate Agreement?
 - [ ] **Data Handling** — Where is data processed and stored?
+- [ ] **Data License** — Can the vendor use your recordings or notes to train or build its products? See the [EHR Agreement Checklist](ehr-agreement-checklist.md)
 - [ ] **Patient Consent** — How do they recommend handling consent?
 
 !!! note

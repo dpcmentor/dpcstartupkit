@@ -228,7 +228,7 @@ This is the system of record. Don't reinvent it.
 | Tool | Purpose | Where |
 |---|---|---|
 | **GitHub Issues** | Bugs, features, link rot, anything actionable | [`/issues`](https://github.com/dpcmentor/dpcstartupkit/issues) |
-| **`REVIEW-STATUS.md`** | Per-guide human review progress (134 docs, status per document) | Repo root |
+| **`REVIEW-STATUS.md`** | Per-guide human review progress (135 docs, status per document) | Repo root |
 | **`CONTENT-ROADMAP.md`** | Planned-but-unwritten content, P1/P2/P3 priority | Repo root |
 | **`NOTES.md`** | Free-form scratchpad for half-formed ideas | Repo root |
 

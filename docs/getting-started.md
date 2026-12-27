@@ -94,9 +94,10 @@ You're building out your practice infrastructure.
 **Technology:**
 
 1. [EMR Selection Guide](technology/emr-selection-guide.md) — Choose the right system
-2. [Practice Website Essentials](technology/practice-website-essentials.md) — Build your web presence
-3. [Telehealth Platforms](technology/telehealth-platforms.md) — Virtual visit setup
-4. [Patient Communication Tools](technology/patient-communication-tools.md) — Messaging systems
+2. [EHR Agreement Checklist](technology/ehr-agreement-checklist.md) — Read the terms before you sign
+3. [Practice Website Essentials](technology/practice-website-essentials.md) — Build your web presence
+4. [Telehealth Platforms](technology/telehealth-platforms.md) — Virtual visit setup
+5. [Patient Communication Tools](technology/patient-communication-tools.md) — Messaging systems
 
 **Compliance:**
 

@@ -152,7 +152,7 @@ Large health system EMRs generally not recommended for solo/small DPC.
 | **Lab integration** | Order labs, receive results electronically |
 | **Document management** | Store outside records, consult notes, images |
 | **Mobile access** | Chart on phone/tablet for home visits or after-hours |
-| **Data export** | Ability to export your data if you switch systems |
+| **Data export** | A complete, usable export you can run yourself. Do not settle for "yes"; ask about [format, contents, fee and access](ehr-agreement-checklist.md#the-charts) |
 
 ### Important Features
 
@@ -313,10 +313,19 @@ Large health system EMRs generally not recommended for solo/small DPC.
 - DPC-specific customer base?
 
 **Data Ownership:**
-- Who owns the data?
-- How do you export data if leaving?
-- What format is data exported in?
+- What can you do with my data besides run the software, and does that end when I leave?
+- Who owns de-identified data derived from my practice?
+- What format is data exported in, and what is left out?
 - Is there a fee for data export?
+- How long do I keep access after I leave?
+- If you bill my members, can their saved cards move with me?
+
+**Contract Terms:**
+- What can you change without my signature?
+- What happens if I add a partner or sell?
+- When can you suspend my access?
+
+The [EHR Agreement Checklist](ehr-agreement-checklist.md) covers these and the other clauses to read before you sign.
 
 **Security & Compliance:**
 - HIPAA compliant?
@@ -408,7 +417,11 @@ Large health system EMRs generally not recommended for solo/small DPC.
 
 ### Mistake 5: Skipping References
 **Problem:** Relying on demos and marketing; surprised by real-world issues.
-**Solution:** Always talk to current users, especially DPC practices.
+**Solution:** Always talk to current users, especially DPC practices. Ask to hear from a former customer, too.
+
+### Mistake 6: Signing Without Reading the Agreement
+**Problem:** Comparing features for weeks, then clicking through the terms that control your charts.
+**Solution:** Work through the [EHR Agreement Checklist](ehr-agreement-checklist.md) before you commit.
 
 ---
 
@@ -430,6 +443,8 @@ Create a simple scoring matrix:
 
 *Score each 1-5, multiply by weight, sum for total.*
 
+**Treat the agreement as pass/fail, not a score.** A high total does not make up for a data license or exit terms you could not live with.
+
 ### Final Considerations
 
 **Choose the EMR that:**
@@ -437,7 +452,7 @@ Create a simple scoring matrix:
 - Your patients can navigate
 - Fits your budget sustainably
 - Has responsive support
-- Allows you to own/export your data
+- Limits how the vendor can use your data, and lets you leave with a complete export
 
 !!! tip
     No EMR is perfect. Choose "good enough" that you can grow with, rather than waiting for perfect.
@@ -467,6 +482,7 @@ Create a simple scoring matrix:
 ### Decision Phase
 - [ ] Complete comparison matrix
 - [ ] Discuss with any partners/staff
+- [ ] Work through the [EHR Agreement Checklist](ehr-agreement-checklist.md)
 - [ ] Negotiate contract terms
 - [ ] Review and sign BAA
 - [ ] Execute contract
@@ -478,6 +494,7 @@ Create a simple scoring matrix:
 - [ ] Test all critical workflows
 - [ ] Import/enter initial patient data
 - [ ] Go live with first patients
+- [ ] Run and open a test export in the first month
 - [ ] Document any workflow adjustments needed
 
 ---

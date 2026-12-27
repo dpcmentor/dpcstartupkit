@@ -110,12 +110,13 @@ practicing in that state may promote one to Reviewed.
 |----------|--------|----------|------|-------|
 | [emr-selection-guide.md](docs/technology/emr-selection-guide.md) | Read-through | JF | 2026-06-15 | |
 | [emr-vendor-directory.md](docs/technology/emr-vendor-directory.md) | Read-through | JF | 2026-06-15 | Vendors, prices, BAA, EPCS and AI scribe re-checked on vendor sites 2026-11-02 (#82); awaiting JF read-through |
+| [ehr-agreement-checklist.md](docs/technology/ehr-agreement-checklist.md) | Not Reviewed | | | New 2026-12-26, prompted by an article by Maryal Concepcion, MD (My DPC Story), own structure and wording. 45 CFR 164.308, 164.502, 170.403 and 171.302 and the Stripe page read at source 2026-12-26 (eCFR text as of 2026-12-22). HHS FAQs 544 and 2074 opened by JF and read 2026-12-27. Reviewer: recheck 170.403 after HTI-5 takes effect 2026-12-28 |
 | [telehealth-platforms.md](docs/technology/telehealth-platforms.md) | Read-through | JF | 2026-09-24 | Zoom pricing corrected 10x too high; Klara acquired by ModMed; Skype retirement reflected; targeted correction 2026-12-21 (#92): DEA telemedicine final rule (91 FR 77660), reported by DPS Law (Law Offices of David P. Sheehan, PLLC); not a new read-through |
 | [patient-communication-tools.md](docs/technology/patient-communication-tools.md) | Read-through | JF | 2026-09-24 | OhMD price is now $300+/mo, was listed as $0-200; fax vendor BAA scope detailed |
 | [practice-website-essentials.md](docs/technology/practice-website-essentials.md) | Read-through | JF | 2026-09-24 | Builder prices updated; Google Domains removed (sold to Squarespace 2023); 2026 HSA note on tiered pricing; targeted corrections 2026-11-01 (#75-#80), not a new read-through |
 | [scheduling-systems.md](docs/technology/scheduling-systems.md) | Read-through | JF | 2026-09-24 | No HIPAA/BAA content despite handling PHI; added, with per-vendor BAA availability |
 | [lab-imaging-integration.md](docs/technology/lab-imaging-integration.md) | Read-through | JF | 2026-09-24 | A listed lab vendor domain now redirects through an ad-fingerprinting chain; removed; Healthcare Bluebook renamed Valenz Bluebook |
-| [ai-clinical-tools.md](docs/technology/ai-clinical-tools.md) | Reviewed | JF | 2026-09-22 | Every legal, regulatory and pricing claim checked against primary sources 2026-09-22; state AI-disclosure laws added |
+| [ai-clinical-tools.md](docs/technology/ai-clinical-tools.md) | Reviewed | JF | 2026-09-22 | Every legal, regulatory and pricing claim checked against primary sources 2026-09-22; state AI-disclosure laws added; targeted addition 2026-12-26: data-license question and link to EHR Agreement Checklist, not a new review |
 
 ## Marketing
 
@@ -138,7 +139,7 @@ practicing in that state may promote one to Reviewed.
 | [controlled-substances-compliance.md](docs/compliance-legal/controlled-substances-compliance.md) | Reviewed | JF | 2026-09-22 | New - DEA, PDMP, EPCS; Every legal, tax, regulatory and pricing claim checked against primary sources 2026-09-22 (PRs #45, #46); sources linked on page; targeted correction 2026-12-21 (#92): DEA telemedicine final rule (91 FR 77660), reported by DPS Law (Law Offices of David P. Sheehan, PLLC); not a new read-through |
 | [telehealth-legal-considerations.md](docs/compliance-legal/telehealth-legal-considerations.md) | Reviewed | JF | 2026-09-22 | New - licensing, platforms; Every legal, tax, regulatory and pricing claim checked against primary sources 2026-09-22 (PRs #45, #46); sources linked on page; targeted correction 2026-12-21 (#92): DEA telemedicine final rule (91 FR 77660), reported by DPS Law (Law Offices of David P. Sheehan, PLLC); not a new read-through |
 | [corporate-practice-medicine.md](docs/compliance-legal/corporate-practice-medicine.md) | Reviewed | JF | 2026-09-22 | New - CPOM, MSO structures; Every legal, tax, regulatory and pricing claim checked against primary sources 2026-09-22 (PRs #45, #46); sources linked on page |
-| [baa-requirements.md](docs/compliance-legal/baa-requirements.md) | Reviewed | JF | 2026-09-22 | Every legal, tax, regulatory and pricing claim checked against primary sources 2026-09-22 (PRs #45, #46); sources linked on page |
+| [baa-requirements.md](docs/compliance-legal/baa-requirements.md) | Reviewed | JF | 2026-09-22 | Every legal, tax, regulatory and pricing claim checked against primary sources 2026-09-22 (PRs #45, #46); sources linked on page; targeted addition 2026-12-26: de-identification, export-first termination steps and link to EHR Agreement Checklist, not a new review |
 | [privacy-practices-guide.md](docs/compliance-legal/privacy-practices-guide.md) | Reviewed | JF | 2026-09-22 | Every legal, tax, regulatory and pricing claim checked against primary sources 2026-09-22 (PRs #45, #46); sources linked on page |
 | [required-documentation.md](docs/compliance-legal/required-documentation.md) | Reviewed | JF | 2026-09-22 | Every legal, tax, regulatory and pricing claim checked against primary sources 2026-09-22 (PRs #45, #46); sources linked on page |
 | [incident-response-plan.md](docs/compliance-legal/incident-response-plan.md) | Reviewed | JF | 2026-09-22 | Every legal, tax, regulatory and pricing claim checked against primary sources 2026-09-22 (PRs #45, #46); sources linked on page |
@@ -287,7 +288,7 @@ All 50 state guides require review. Each includes:
 | Business Formation | 9 | 0 | 9 |
 | Small Business Fundamentals | 9 | 0 | 9 |
 | Pricing & Membership | 7 | 0 | 7 |
-| Technology | 8 | 2 | 6 |
+| Technology | 9 | 2 | 7 |
 | Marketing | 6 | 0 | 6 |
 | Compliance & Legal | 10 | 0 | 10 |
 | Operations | 12 | 0 | 12 |
@@ -296,6 +297,6 @@ All 50 state guides require review. Each includes:
 | Templates (Docs) | 1 | 0 | 1 |
 | State Guides | 50 | 50 | 0 |
 | Root Documents | 5 | 0 | 5 |
-| **Total** | **134** | **57** | **77** |
+| **Total** | **135** | **57** | **78** |
 
 *Last updated: 2026-06-15*
