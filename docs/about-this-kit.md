@@ -27,6 +27,9 @@ Nothing here is for sale, and nobody pays for placement.
 - Contributors must disclose any financial relationship with a product or
   company they mention, before their change is accepted. See
   [Before you write](CONTRIBUTING.md#before-you-write).
+- Jack Forbush, who built the kit, is a founding member of the Direct Primary
+  Care Alliance and has no current relationship with it. The kit cites and
+  links to the Alliance on several pages, so you should know that.
 
 ## How it is kept current
 

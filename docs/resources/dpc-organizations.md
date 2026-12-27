@@ -25,6 +25,8 @@ The Direct Primary Care community has grown significantly, with organizations pr
 
 A non-profit membership organization run by and for DPC physicians ("DPC Doctors Helping DPC Doctors").
 
+**Disclosure:** Jack Forbush, DO, who built this kit, is a founding member of the DPC Alliance and has no current relationship with it.
+
 **What They Offer:**
 - Mentorship and peer groups (DPC Masterminds)
 - Online member forum and library (DPC Exchange)
