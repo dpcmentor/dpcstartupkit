@@ -122,7 +122,7 @@ Your own cyber policy may need to fill the gap. See the [Business Insurance Guid
 
 ## Bad Day 4: You Have a Dispute
 
-- **Suspension.** Can they cut off access for a late or disputed payment? Look for written notice, time to fix the problem, and read-only access in the meantime.
+- **Suspension.** Can they cut off access for a late or disputed payment? Look for written notice, time to fix the problem, and read-only access in the meantime. If you are a HIPAA covered entity, HHS says a vendor may not lock you out of patient data over a payment dispute ([HHS FAQ 2074](https://www.hhs.gov/hipaa/for-professionals/faq/2074/may-a-business-associate-of-a-hipaa-covered-entity-block-or-terminate-access/index.html)).
 - **Indemnity.** Check whether your duty to cover the vendor's legal costs has a limit, and whether it includes problems the vendor caused.
 - **Where and how.** Look for required arbitration, a distant court, or a duty to pay their legal fees if you lose.
 - **Audits and certifications.** Can they inspect your use and bill you for it? Prescribing, lab and payment networks may add duties you have to certify.
@@ -170,7 +170,7 @@ Ask which document controls if the BAA and the service agreement conflict. Many 
 
 | Rule | What it does | Limits |
 |------|--------------|--------|
-| **No "kill switch"** | HHS says a business associate may not block or terminate a covered entity's access to its own PHI ([HHS FAQ 2074](https://www.hhs.gov/hipaa/for-professionals/faq/2074/may-a-business-associate-of-a-hipaa-covered-entity-block-or-terminate-access/index.html)) | Applies when you are a covered entity. HHS also expects you not to sign terms that keep you from your own records |
+| **No "kill switch"** | HHS says a business associate may not block or terminate a covered entity's access to its own PHI, including to settle a payment dispute ([HHS FAQ 2074](https://www.hhs.gov/hipaa/for-professionals/faq/2074/may-a-business-associate-of-a-hipaa-covered-entity-block-or-terminate-access/index.html)) | Applies when you are a covered entity. The duty runs both ways: if you sign BAA terms that keep you from your own records, HHS says you are out of compliance too |
 | **Export fees** | The information-blocking rules give no safe harbor to a fee for using the certified export function to switch systems, or to an export fee that was not agreed to in writing when you got the system ([45 CFR 171.302(b)](https://www.ecfr.gov/current/title-45/section-171.302)) | Applies to developers of certified health IT. A fee outside the safe harbor is open to challenge, not automatically illegal |
 | **Right to talk about the product** | Developers of certified health IT generally may not restrict what users say about usability, security, user experience and related topics, or enforce a contract that does ([45 CFR 170.403](https://www.ecfr.gov/current/title-45/section-170.403)) | Applies to developers of certified health IT, with exceptions such as intellectual property and limits on screenshots. Text checked as of 2026-12-22; other certification rules change on 2026-12-28, so read the current version |
 
