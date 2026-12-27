@@ -115,7 +115,7 @@ HIPAA requires specific provisions ([45 CFR 164.504(e)(2)](https://www.ecfr.gov/
 **2. Prohibited Uses**
 - BA cannot use PHI except as permitted
 - Cannot disclose except as permitted
-- De-identifying PHI counts as a use, so the BA needs permission in the BAA to do it ([HHS FAQ 544](https://www.hhs.gov/hipaa/for-professionals/faq/544/may-a-health-information-organization-de-identify-information/index.html)). Decide whether you want to grant it
+- De-identifying PHI counts as a use, so the BA needs permission in the BAA to do it ([45 CFR 164.502(d)](https://www.ecfr.gov/current/title-45/section-164.502); [HHS FAQ 544](https://www.hhs.gov/hipaa/for-professionals/faq/544/may-a-health-information-organization-de-identify-information/index.html)). Decide whether you want to grant it
 
 **3. Safeguards, Including the Security Rule**
 - BA must implement appropriate safeguards

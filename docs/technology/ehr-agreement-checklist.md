@@ -66,7 +66,7 @@ Do not settle for "yes, you can export." Ask for the details:
 
 This is the exit problem most specific to DPC. If your EHR or membership platform also charges your members, leaving can mean asking every member to enter a card again. Some will not get around to it, and you lose the revenue.
 
-Saved cards often can be moved. Stripe, for example, will transfer them to another processor that meets the top card-security standard ([Stripe: data export](https://docs.stripe.com/get-started/data-migrations/pan-export)). Whether *you* can request that depends on whose processing account it is. Ask:
+Saved cards often can be moved. Stripe, for example, will transfer card details to another processor that meets the top card-security standard, but not the subscriptions themselves ([Stripe: data export](https://docs.stripe.com/get-started/data-migrations/pan-export)). Expect to set up each member's recurring charge again. Whether *you* can request that depends on whose processing account it is. Ask:
 
 - Is the processing account in my practice's name, or yours?
 - Will you release saved cards and bank accounts to my next processor? In writing, at what cost, and how long does it take?
@@ -158,8 +158,8 @@ An agreement can say that you own your data and still let the vendor use it broa
 
 If you are a HIPAA covered entity, the BAA sets limits here:
 
-- The vendor may use protected health information (PHI) only as the BAA permits or the law requires ([45 CFR 164.504(e)](https://www.ecfr.gov/current/title-45/section-164.504)).
-- De-identifying PHI is itself a use of PHI, so the BAA has to allow it ([HHS FAQ 544](https://www.hhs.gov/hipaa/for-professionals/faq/544/may-a-health-information-organization-de-identify-information/index.html)). Search the BAA for "de-identify."
+- The vendor may use protected health information (PHI) only as the BAA permits or the law requires ([45 CFR 164.502(a)(3)](https://www.ecfr.gov/current/title-45/section-164.502)).
+- De-identifying PHI is itself a use of PHI, so the BAA has to allow it ([45 CFR 164.502(d)](https://www.ecfr.gov/current/title-45/section-164.502); [HHS FAQ 544](https://www.hhs.gov/hipaa/for-professionals/faq/544/may-a-health-information-organization-de-identify-information/index.html)). Search the BAA for "de-identify."
 - Once data is properly de-identified, HIPAA no longer limits its use. **The time to say no is before you sign.**
 
 Ask which document controls if the BAA and the service agreement conflict. Many DPC practices that bill no insurance electronically are not covered entities (see [HIPAA Compliance Basics](../compliance-legal/hipaa-compliance-basics.md)). If that is you, the contract may be your main protection.
@@ -171,8 +171,8 @@ Ask which document controls if the BAA and the service agreement conflict. Many 
 | Rule | What it does | Limits |
 |------|--------------|--------|
 | **No "kill switch"** | HHS says a business associate may not block or terminate a covered entity's access to its own PHI ([HHS FAQ 2074](https://www.hhs.gov/hipaa/for-professionals/faq/2074/may-a-business-associate-of-a-hipaa-covered-entity-block-or-terminate-access/index.html)) | Applies when you are a covered entity. HHS also expects you not to sign terms that keep you from your own records |
-| **Export fees** | The information-blocking rules do not protect a fee for exporting electronic health information through the certified export function when you are switching systems ([45 CFR 171.302](https://www.ecfr.gov/current/title-45/section-171.302)) | Applies to certified health IT |
-| **Right to talk about the product** | Developers of certified health IT are limited in restricting what users say about usability, security, user experience and related topics ([45 CFR 170.403](https://www.ecfr.gov/current/title-45/section-170.403)) | Applies to developers of certified health IT, with exceptions. The certification rules were revised effective 2026-12-28, so read the current text |
+| **Export fees** | The information-blocking rules give no safe harbor to a fee for using the certified export function to switch systems, or to an export fee that was not agreed to in writing when you got the system ([45 CFR 171.302(b)](https://www.ecfr.gov/current/title-45/section-171.302)) | Applies to developers of certified health IT. A fee outside the safe harbor is open to challenge, not automatically illegal |
+| **Right to talk about the product** | Developers of certified health IT generally may not restrict what users say about usability, security, user experience and related topics, or enforce a contract that does ([45 CFR 170.403](https://www.ecfr.gov/current/title-45/section-170.403)) | Applies to developers of certified health IT, with exceptions such as intellectual property and limits on screenshots. Text checked as of 2026-12-22; other certification rules change on 2026-12-28, so read the current version |
 
 **Ask every vendor: "Is your product ONC-certified, and to which criteria?"** Certification is voluntary, and a DPC-focused EHR may not have it. Look the product up in the federal [Certified Health IT Product List](https://chpl.healthit.gov/). If it is not listed, do not count on the last two rules. Get those protections written into the agreement.
 
