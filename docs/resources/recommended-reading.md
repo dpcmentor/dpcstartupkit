@@ -178,6 +178,7 @@ Each show below was checked against its public feed on 2026-09-23; "publishing" 
 **My DPC Story** — [mydpcstory.com](https://www.mydpcstory.com/)
 - Hosted by Maryal Concepcion, MD; interviews with DPC physicians, about 340 episodes
 - Diverse practice models
+- The show accepts sponsors; episode notes have named Hint Health, a DPC software vendor, among them
 - Publishing as of September 2026
 
 **DPC Life: Direct Primary Care Podcast** — [dpclife.com](https://dpclife.com/)
