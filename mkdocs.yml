@@ -76,6 +76,13 @@ theme:
 plugins:
   - search:
       separator: '[\s\-,:!=\[\]()"/]+|(?!\b)(?=[A-Z][a-z])|\.(?!\d)|&[lg]t;'
+  - blog:
+      post_date_format: long
+      post_url_format: "{slug}"
+      post_excerpt: required   # every post needs a <!-- more --> marker
+      archive: false
+      categories: false
+      draft_on_serve: true     # draft: true posts show in preview, never on the live site
   - minify:
       minify_html: true
   - git-revision-date-localized:
@@ -161,6 +168,8 @@ nav:
   - Home: index.md
   - About This Kit: about-this-kit.md
   - What Changed: changelog.md
+  - Blog:
+    - blog/index.md
 
   - Bootstrap:
     - Start Here: bootstrap/README.md
