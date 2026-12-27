@@ -115,6 +115,53 @@ message is not clear.
 
 ---
 
+## Writing a blog post
+
+The [blog](blog/index.md) carries short posts that send readers to the guides.
+A post makes one point. If it needs a table of rules or a long checklist, that
+belongs in a guide, and the post should link to it.
+
+1. **Pick a topic** from a new or recently updated guide. Something you have
+   dealt with in your own practice makes the best post.
+2. **Create a file** in `docs/blog/posts/`, named with lowercase words and
+   hyphens, starting with this block:
+
+    ```markdown
+    ---
+    date: 2027-01-15
+    slug: short-name-for-the-link
+    description: One sentence for search results.
+    draft: true
+    ---
+
+    # Title of the post
+
+    *By Your Name, DO*
+
+    Opening paragraph, shown on the blog page.
+
+    <!-- more -->
+
+    The rest of the post.
+    ```
+
+3. **Open a pull request.** While `draft: true` is there, the post shows in a
+   local preview but not on the live site.
+4. **A physician reviews it.** They check the claims and sources, and that any
+   commercial tie is disclosed in the post itself, where readers can see it.
+5. **Remove the `draft: true` line and merge.** The post is live a few minutes
+   later.
+
+The rules in [Before you write](#before-you-write) apply to posts too: write
+original text, cite primary sources, do not steer readers to one vendor, and
+end with the educational disclaimer. If a post was drafted with AI, the
+physician named on it is responsible for what it says.
+
+Not a GitHub user? Send a draft or an idea to
+[support@dpcmentor.com](mailto:support@dpcmentor.com).
+
+---
+
 ## Reviewing a guide
 
 Progress is tracked in [REVIEW-STATUS.md](https://github.com/dpcmentor/dpcstartupkit/blob/main/REVIEW-STATUS.md).
@@ -201,6 +248,7 @@ All published content lives under `docs/`, organized by section:
 
 ```
 docs/
+├── blog/                         # Blog page, with posts in blog/posts/
 ├── bootstrap/                    # Lowest-cost launch path
 ├── getting-started.md
 ├── business-formation/           # Entity, registration, insurance, tax
@@ -217,7 +265,8 @@ docs/
 ```
 
 A new page must also be added to the `nav` section of `mkdocs.yml`, or the
-strict build will fail.
+strict build will fail. Blog posts are the exception: they are picked up from
+`docs/blog/posts/` automatically.
 
 ### Page structure
 

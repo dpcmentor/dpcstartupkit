@@ -43,6 +43,7 @@ dpcstartupkit/
     ├── getting-started.md     # Quick-start guide
     ├── CONTRIBUTING.md        # Contributor guide (in-nav)
     ├── assets/                # Theme assets, logo, stylesheets
+    ├── blog/                  # Blog index; posts in blog/posts/
     ├── bootstrap/             # Bootstrap-first launch path
     ├── business-formation/    # Legal entities, registration, insurance
     ├── small-business-fundamentals/  # Accounting, cash flow, taxes
