@@ -25,8 +25,6 @@ The Direct Primary Care community has grown significantly, with organizations pr
 
 A non-profit membership organization run by and for DPC physicians ("DPC Doctors Helping DPC Doctors").
 
-**Disclosure:** Jack Forbush, DO, who built this kit, is a founding member of the DPC Alliance and has no current relationship with it.
-
 **What They Offer:**
 - Mentorship and peer groups (DPC Masterminds)
 - Online member forum and library (DPC Exchange)
@@ -198,7 +196,6 @@ See [DPC Communities](dpc-communities.md) for more on how to use these.
 **[My DPC Story](https://www.mydpcstory.com/)** (podcast, host Maryal Concepcion, MD)
 - Interviews with DPC physicians (300+ episodes)
 - Varied practice models and perspectives
-- Accepts sponsors; episode notes have named Hint Health, a DPC software vendor, among them
 
 **[DPC Frontier recordings](https://www.dpcfrontier.com/recordings)**
 - Recorded talks and CME sessions
