@@ -23,10 +23,11 @@ build housekeeping are left out. Every change, large or small, is visible in the
   the kit does not take requests to list a product or company. Vendors are
   named only when a whole category is reviewed.
 - **Clearer disclosures.** The kit now says that its author is a founding
-  member of the DPC Alliance with no current relationship to it, that one
-  listed podcast has had a DPC software vendor as a sponsor, and that a
-  co-author of the *State of DPC 2026* report sells software to DPC
-  practices. DPC podcasts are now listed on one page.
+  member of the DPC Alliance with no current relationship to it, and that one
+  listed podcast has had a DPC software vendor as a sponsor. DPC podcasts are
+  now listed on one page. The pricing pages now credit the *State of DPC
+  2026* survey to the DPC Alliance alone; they had also named Hint Health as
+  an author.
 
 ## November 2026
 
