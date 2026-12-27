@@ -195,10 +195,8 @@ See [DPC Communities](dpc-communities.md) for more on how to use these.
 
 ### Podcasts and News
 
-**[My DPC Story](https://www.mydpcstory.com/)** (podcast, host Maryal Concepcion, MD)
-- Interviews with DPC physicians (300+ episodes)
-- Varied practice models and perspectives
-- Accepts sponsors; episode notes have named Hint Health, a DPC software vendor, among them
+**DPC podcasts**
+- Listed on [Podcasts and Media](podcasts-media.md#dpc-focused-podcasts), with any commercial ties noted
 
 **[DPC Frontier recordings](https://www.dpcfrontier.com/recordings)**
 - Recorded talks and CME sessions

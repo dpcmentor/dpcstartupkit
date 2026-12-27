@@ -119,7 +119,7 @@ The national average adult membership was **$98.64/month** in the State of DPC 2
 | Children | $20-$35 | $35-$50 | $50-$75 |
 | Family Cap | $150-$200 | $200-$300 | $300-$400 |
 
-*Sources: State of DPC 2026 (DPC Alliance and Hint Health); the [AAFP DPC overview](https://www.aafp.org/practice-operations/practice-and-payment-models/direct-primary-care) cites a broader $50-$100/month range. Children and family-cap figures are estimates.*
+*Sources: State of DPC 2026 (DPC Alliance and Hint Health, which sells software to DPC practices); the [AAFP DPC overview](https://www.aafp.org/practice-operations/practice-and-payment-models/direct-primary-care) cites a broader $50-$100/month range. Children and family-cap figures are estimates.*
 
 !!! warning "Subject to change"
     A family cap in the $300-$400 band, or an adult or senior tier above $150/month, is above the 2026 HSA caps ($150 individual, $300 for an arrangement covering more than one person; [IRS Notice 2026-05](https://www.irs.gov/pub/irs-drop/n-26-05.pdf)). Members with HSA-qualified high-deductible plans lose HSA eligibility at those prices. See the 2026 HSA box under Model 2.

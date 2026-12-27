@@ -175,16 +175,7 @@ Each show below was checked against its public feed on 2026-09-23; "publishing" 
 
 ### DPC-Focused
 
-**My DPC Story** — [mydpcstory.com](https://www.mydpcstory.com/)
-- Hosted by Maryal Concepcion, MD; interviews with DPC physicians, about 340 episodes
-- Diverse practice models
-- The show accepts sponsors; episode notes have named Hint Health, a DPC software vendor, among them
-- Publishing as of September 2026
-
-**DPC Life: Direct Primary Care Podcast** — [dpclife.com](https://dpclife.com/)
-- Hosted by Anne Gonzalez, MD; weekly conversations with DPC physicians
-- The show is affiliated with the host's DPC consulting business (Harmony Ops Health)
-- Publishing as of September 2026
+The DPC shows, with who makes each one and any commercial ties, are listed once on [Podcasts and Media](podcasts-media.md#dpc-focused-podcasts).
 
 !!! note "Entries removed 2026-09-23"
     An earlier version of this page listed a "DPC Docs Podcast". No podcast by that name appears in the Apple Podcasts directory; "DPC Docs" is a physician Facebook group (see [DPC Communities](dpc-communities.md)). "DPC News" is a news site, not a podcast; it is listed above under Articles and Reports.
@@ -299,7 +290,7 @@ Each show below was checked against its public feed on 2026-09-23; "publishing" 
 ### Getting Started
 - [ ] Read one DPC-specific book or comprehensive guide
 - [ ] Follow the DPC Frontier blog or DPC News
-- [ ] Listen to My DPC Story or DPC Life (start with a few episodes)
+- [ ] Listen to a DPC podcast (start with a few episodes)
 
 ### Building Knowledge
 - [ ] Read The E-Myth Physician
