@@ -10,8 +10,7 @@ build housekeeping are left out. Every change, large or small, is visible in the
   [what to read before you sign with an EHR vendor](technology/ehr-agreement-checklist.md):
   how the agreement holds up if you leave, the vendor is sold, the system
   fails, you have a dispute or you are suddenly absent, plus what the vendor
-  may do with your data and steps if you have already signed. It was prompted
-  by an article by Maryal Concepcion, MD, of My DPC Story. The EMR, BAA,
+  may do with your data and steps if you have already signed. The EMR, BAA,
   attorney, partnership and exit pages now point to it, and the switching
   steps say to verify your export before you give notice.
 - **DEA telemedicine prescribing updated.** DEA published a final rule on

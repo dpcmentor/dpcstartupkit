@@ -282,7 +282,3 @@ See [Working with Attorneys](../business-formation/working-with-attorneys.md).
 - [EMR Vendor Directory](emr-vendor-directory.md) - Vendors, prices and switching steps
 - [BAA Requirements](../compliance-legal/baa-requirements.md) - What the BAA must contain
 - [AI Clinical Tools](ai-clinical-tools.md) - Scribes and where their data goes
-
-## Further Reading
-
-This page was prompted by Maryal Concepcion, MD, FAAFP, ["Who Owns Your Charts? Reading a Direct Primary Care EHR Agreement Like a Non-Compete"](https://www.mydpcstory.com/post/direct-primary-care-ehr-agreement-who-owns-your-charts) (My DPC Story, December 2026). Several of the clauses above, including data licenses, change of control and limits on public comment, are ones that article brought to our attention. It is worth reading in full for a physician's first-hand view.
