@@ -33,6 +33,8 @@ Podcasts, blogs, and other media provide ongoing education and inspiration for D
 
 **Also on the site:** Event listings and a DPC practice mapper
 
+**Note:** The show's site seeks sponsors. A [July 2025 special edition](https://www.buzzsprout.com/1611619/episodes/17526162-empowering-direct-primary-care-through-community-insights-from-dr-jamie-baines-and-zak-holdsworth-of-hint-health) featured the CEO of Hint Health, a DPC software vendor, and its notes invite listeners to try Hint's EMR and launch program
+
 ---
 
 ### DPC Life: Direct Primary Care Podcast
