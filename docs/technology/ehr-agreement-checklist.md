@@ -66,7 +66,7 @@ Do not settle for "yes, you can export." Ask for the details:
 
 This is the exit problem most specific to DPC. If your EHR or membership platform also charges your members, leaving can mean asking every member to enter a card again. Some will not get around to it, and you lose the revenue.
 
-Saved cards often can be moved. Stripe, for example, will transfer card details to another processor that meets the top card-security standard, but not the subscriptions themselves ([Stripe: data export](https://docs.stripe.com/get-started/data-migrations/pan-export)). Expect to set up each member's recurring charge again. Whether *you* can request that depends on whose processing account it is. Ask:
+Saved cards often can be moved. Stripe, for example, will transfer card details to another processor that meets the top card-security standard, but not the subscriptions themselves ([Stripe: data export](https://docs.stripe.com/get-started/data-migrations/pan-export)). Expect to set up each member's recurring charge again. Whether *you* can request the transfer depends on whose processing account it is. Ask:
 
 - Is the processing account in my practice's name, or yours?
 - Will you release saved cards and bank accounts to my next processor? In writing, at what cost, and how long does it take?
